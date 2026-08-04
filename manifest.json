@@ -1,0 +1,17 @@
+{
+  "name": "Caderneta de Contas",
+  "short_name": "Contas",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EFE9DC",
+  "theme_color": "#26312A",
+  "description": "Caderneta pessoal para controlar contas e recebimentos.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
